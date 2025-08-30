@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Header/Nav -->
+  <header class=" fixed flex flex-col bg-white md:flex-row items-center justify-between p-4 border-1 border-gray pointer-coarse:p-4 ">
+    <div class="flex items-center space-x-2">
+      <span class="text-2xl"><img src="assets/RevoU.png" class="w-10 h-10"></span>
+      <a href="#" class="text-xl font-bold">My Website</a>
+    </div>
+    <nav class="mt-2 md:mt-0 bg-white">
+      <ul class="fixed right-10 flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-4 ">
+        <li><a href="#" class="px-6 py-2 hover:bg-gray-100">Home</a></li>
+        <li><a href="#profile" class="px-6 py-2 hover:bg-gray-100">Our Profile</a></li>
+        <li><a href="#" class="px-6 py-2 hover:bg-gray-100">Portfolio</a></li>
+        <li><a href="#message" class="px-6 py-2 hover:bg-gray-100">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+<main class="pt-20">
+  <!-- Hero Section -->
+  <section id="home" class="text-left p-8 max-w-4xl mx-auto">
+    <h1 class="text-2xl md:text-4xl font-bold mb-2">Hi Nawa, Welcome To Website</h1>
+    <p class="text-sm md:text-base mb-6">Ini adalah website pertamaku bersama RevoU</p>
+    <div class="border border-gray-300 w-1366 md:w-auto mx-auto h-578 flex items-center justify-center text-gray-400">
+      <div class="w-1366 h-578">
+        <img src="/assets/Faliqul (1).svg" alt="Ilustrasi" class="w-1366 h-578" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Headquarter Section -->
+  <section id="profile" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-xl font-semibold mb-6 text-center">Our Headquarter</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 justify-items-center">
+      <div class="flex flex-col items-center space-y-2">
+        <div class="w-24 h-24 rounded-full border border-gray-400"></div>
+        <span>Jakarta</span>
+      </div>
+      <div class="flex flex-col items-center space-y-2">
+        <div class="w-24 h-24 rounded-full border border-gray-400"></div>
+        <span>Bandung</span>
+      </div>
+      <div class="flex flex-col items-center space-y-2">
+        <div class="w-24 h-24 rounded-full border border-gray-400"></div>
+        <span>Surabaya</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us Section -->
+  <section id="message" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-xl font-semibold mb-6 text-left">Message Us</h2>
+    <div class="flex flex-col md:flex-row md:space-x-8 space-y-6 md:space-y-0">
+      
+      <!-- Form -->
+      <form class="flex-1 space-y-4" action="#" method="POST">
+        <div>
+          <label for="nama" class="block mb-1 font-semibold">Nama</label>
+          <input type="text" id="nama" name="nama" class="w-full border border-gray-300 rounded px-3 py-2" placeholder="Nama" />
+        </div>
+
+        <div>
+          <label for="tanggal" class="block mb-1 font-semibold">Tanggal</label>
+          <input type="date" id="tanggal" name="tanggal" class="w-full border border-gray-300 rounded px-3 py-2" />
+        </div>
+
+        <div>
+          <label for="jenis-kelamin" class="block mb-1 font-semibold">Jenis Kelamin</label>
+          <select id="jenis-kelamin" name="jenis-kelamin" class="w-full border border-gray-300 rounded px-3 py-2">
+            <option value="">Pilih</option>
+            <option value="laki-laki">Laki-laki</option>
+            <option value="perempuan">Perempuan</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="pesan" class="block mb-1 font-semibold">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" class="w-full border border-gray-300 rounded px-3 py-2" placeholder="Pesan"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-gray-300 text-gray-900 px-4 py-2 rounded hover:bg-gray-400 transition">Submit</button>
+      </form>
+
+      <!-- Current Time/Info Box -->
+      <div class="flex-1 border border-gray-300 rounded p-4 text-sm whitespace-pre-line font-mono bg-gray-50">
+Current time : Fri Aug 29 2024 11:27:28 GMT+1100
+Nama : Faliqul Khabbi Wannawa
+Jenis Kelamin : Laki-laki
+Pesan : Lagi belajar buat Website bareng RevoU CCSE dan maaf jika masih banyak yang harus dibenahi karena udah deadline :v
+      </div>
+    </div>
+  </section>
+</main>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 border-t text-gray-500 text-sm">
+    Created by Nawa
+  </footer>
+
+</body>
+<script src="js/script.js"></script>
+</html>
